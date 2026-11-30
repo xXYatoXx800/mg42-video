@@ -1,0 +1,180 @@
+{
+ "fps": 30,
+ "duration": 51.5,
+ "ev": {
+  "t1": {
+   "kind": "type",
+   "t": 0.9,
+   "text": "منشار هتلر",
+   "cps": 16,
+   "ding": true
+  },
+  "t2": {
+   "kind": "type",
+   "t": 6.1,
+   "text": "ألف و ميتين",
+   "cps": 16,
+   "ding": true
+  },
+  "t3": {
+   "kind": "type",
+   "t": 13.6,
+   "text": "جحيم",
+   "cps": 16,
+   "ding": true
+  },
+  "t4": {
+   "kind": "type",
+   "t": 17.2,
+   "text": "كل الجبهات",
+   "cps": 16,
+   "ding": true
+  },
+  "r5": {
+   "kind": "roll",
+   "t": 10.4,
+   "t2": 11.2,
+   "from": 1900,
+   "to": 1942
+  },
+  "t6": {
+   "kind": "type",
+   "t": 21.0,
+   "text": "تونس",
+   "cps": 16,
+   "ding": true
+  },
+  "t7": {
+   "kind": "type",
+   "t": 24.6,
+   "text": "1943",
+   "cps": 16,
+   "ding": true
+  },
+  "t8": {
+   "kind": "type",
+   "t": 28.2,
+   "text": "غنموها",
+   "cps": 16,
+   "ding": true
+  },
+  "t9": {
+   "kind": "type",
+   "t": 30.8,
+   "text": "على الجهة الأخرى",
+   "cps": 16,
+   "ding": true
+  },
+  "t10": {
+   "kind": "type",
+   "t": 35.0,
+   "text": "ضدّ صانعيه",
+   "cps": 16,
+   "ding": true
+  },
+  "t11": {
+   "kind": "type",
+   "t": 38.45,
+   "text": "تونس",
+   "cps": 16,
+   "ding": true
+  },
+  "mk12": {
+   "kind": "hit",
+   "t": 38.6,
+   "dur": 0.4
+  },
+  "t13": {
+   "kind": "type",
+   "t": 41.2,
+   "text": "انقطع",
+   "cps": 16,
+   "ding": true
+  },
+  "t14": {
+   "kind": "type",
+   "t": 45.0,
+   "text": "ما يربحش",
+   "cps": 16,
+   "ding": true
+  }
+ },
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "projector",
+   "gain": -30,
+   "loop": true
+  },
+  {
+   "t": 0.3,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 5.5,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 10.4,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 13.0,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 16.6,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 20.4,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 24.0,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 27.6,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 30.2,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 34.4,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 38.1,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 40.6,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 44.4,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 10.4,
+   "name": "boom",
+   "gain": -19
+  }
+ ]
+}
